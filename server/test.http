@@ -1,0 +1,20 @@
+### Create
+POST http://localhost:5000/api/users
+Content-Type: application/json
+
+{ "name": "Ismail", "email": "ismail@test.com" }
+
+### Read all
+GET http://localhost:5000/api/users
+
+### Read one
+GET http://localhost:5000/api/users/1
+
+### Update
+PUT http://localhost:5000/api/users/1
+Content-Type: application/json
+
+{ "name": "Ismail L.", "email": "ismail@test.com" }
+
+### Delete
+DELETE http://localhost:5000/api/users/1
